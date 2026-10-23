@@ -42,13 +42,14 @@ for k, v in strings.items():
     if any(item in k for item in ["_zero", "_two", "_few", "_many"]):
         continue
 
+    plural = k.endswith('_one') or k.endswith('_other')
     if k.endswith('_one'):
         k = k.replace('_one', '#one')
     elif k.endswith('_other'):
         k = k.replace('_other', '#other')
 
     if '%1$d' in v and not '%2$d' in v:
-        v = v.replace('%1$d', '{count}')
+        v = v.replace('%1$d', '{count}' if plural else '{item}')
     elif '%1$d' in v and '%2$d' in v:
         v = v.replace('%1$d', '{count1}').replace('%2$d', '{count2}')
     elif '%1$s' in v and not '%2$s' in v:
