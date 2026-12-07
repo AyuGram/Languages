@@ -113,6 +113,8 @@
   "QuickAdminShortcuts": "Quick Admin Shortcuts",
 
   "DisableGreetingSticker_PC": "Disable Greeting Sticker",
+  "AutoRunWidgets_PC": "Run Widgets Automatically",
+  "RunWidget_PC": "Run Widget",
 
   "TranslationProvider": "Translation Provider",
 
@@ -139,6 +141,10 @@
 
   "CrashReporting": "Crash Reporting",
   "CrashReportingDescription": "When this option is enabled, you'll be prompted to send a report after the app crashes. You can decide whether to send it or not.",
+  "ReduceNetworkActivity_PC": "Reduce Network Activity",
+  "ReduceNetworkActivityDescription_PC": "When this option is enabled, AyuGram won't fetch supporter badges, missing music covers or interface translation updates, and won't show when accounts were registered. {updates} and the {translator} will keep working.",
+  "ReduceNetworkActivityUpdates_PC": "App updates",
+  "ReduceNetworkActivityTranslator_PC": "translator",
 
   "ResetSettings_PC": "Reset Settings",
   "ResetSettingsConfirmation_PC": "Are you sure you want to reset **all** AyuGram preferences to their defaults?",
@@ -177,6 +183,7 @@
 
   "MaterialSwitches": "MD3 Switch Style",
   "RemoveMessageTail_PC": "Remove Message Tail",
+  "ShowForwardsCount_PC": "Show Forwards Count",
 
   "HideShareButton_PC": "Hide Side \"Share\" Button",
 
@@ -373,6 +380,8 @@
   "MessageDetailsFilePathPC": "File Path",
   "MessageDetailsResolutionPC": "Resolution",
   "MessageDetailsBitratePC": "Bitrate",
+  "MessageDetailsPlatformPC": "Platform",
+  "MessageDetailsLocationPC": "Location",
   "MessageDetailsMimeTypePC": "Mime Type",
   "MessageDetailsDatacenterPC": "Datacenter",
   "MessageDetailsPackOwnerPC": "Pack Owner",
@@ -476,6 +485,7 @@
   "MessageShotPreview": "Preview",
   "MessageShotPreferences": "Preferences",
   "MessageShotCopy": "Copy",
+  "MessageShotCopiedToast": "Image copied to clipboard.",
   "MessageShotSave": "Save",
   "MessageShotTheme": "Theme",
   "MessageShotThemeDefault": "Default",
